@@ -1,0 +1,19 @@
+@import "tailwindcss";
+@theme inline{--color-teal:#008080;--color-deep:#005c5c;--color-mint:#e8f3f1;--color-paper:#fff;--color-soft:#f8f9f8;--color-muted:#82918f;--color-night:#0b1716;--color-fog:#b5c4c1;--color-ink:#172d2c;--color-body:#526664;--color-line:#e5eae8;--font-serif:"Hedvig Letters Serif",serif;--font-sans:"Hedvig Letters Sans",sans-serif}
+html{scroll-behavior:smooth}section[id],footer{scroll-margin-top:72px}
+body{background:var(--color-paper);color:var(--color-body);font-family:var(--font-sans);line-height:1.6}
+h1,h2,h3{font-family:var(--font-serif);color:var(--color-ink);line-height:1.15;text-wrap:balance}
+:focus-visible{outline:3px solid #008080;outline-offset:3px}footer :focus-visible{outline-color:#fff}
+.wrap{max-width:72rem;margin:auto;padding-inline:1.25rem}
+.sec{padding-block:clamp(4rem,9vw,7rem)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:48px;border-radius:12px;padding:0 1.4rem;border:1px solid var(--color-teal);background:var(--color-teal);color:#fff;cursor:pointer;transition:background .2s,border-color .2s}
+.btn:hover{background:var(--color-deep)}
+.alt{background:transparent;color:var(--color-ink);border-color:var(--color-line)}.alt:hover{background:var(--color-mint);border-color:var(--color-teal)}
+.card{background:#fff;border:1px solid var(--color-line);border-radius:12px;padding:1.5rem}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.eyebrow{font-size:.8rem;letter-spacing:.12em;color:var(--color-teal);margin-bottom:.75rem}
+.lift{transition:transform .2s,box-shadow .2s}.lift:hover{transform:translateY(-3px);box-shadow:0 12px 30px #172d2c12}
+.float{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-8px)}}
+.draw{stroke-dasharray:1;animation:draw 5s ease-in-out infinite alternate}@keyframes draw{from{stroke-dashoffset:1}60%,to{stroke-dashoffset:0}}
+.flow{stroke-dasharray:4 6;animation:flow 2s linear infinite}@keyframes flow{to{stroke-dashoffset:-20}}
+@media(prefers-reduced-motion:reduce){.float,.draw,.flow{animation:none;stroke-dasharray:none}.lift:hover{transform:none}}
